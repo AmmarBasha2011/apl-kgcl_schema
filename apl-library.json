@@ -1,20 +1,20 @@
 {
-  "name": "kgcl_schema",
-  "package": "kgcl_schema",
-  "version": "1.0.0",
-  "title": "مكتبة kgcl_schema — مكتبة kgcl_schema للغة APL للغة APL",
-  "description": "مكتبة kgcl_schema للغة APL. كلمات عربية للغة APL تلف حزمة kgcl_schema.",
-  "entry": "kgcl_schema_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "kgcl_schema"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "kgcl_schema"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-kgcl_schema"
+ "name": "kgcl_schema",
+ "package": "kgcl_schema",
+ "version": "1.0.0",
+ "title": "مكتبة kgcl_schema للغة APL",
+ "description": "مكتبة kgcl_schema للغة APL. كلمات عربية للغة APL تلف حزمة kgcl_schema.",
+ "entry": "kgcl_schema_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "kgcl_schema"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "kgcl_schema"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-kgcl_schema"
 }
